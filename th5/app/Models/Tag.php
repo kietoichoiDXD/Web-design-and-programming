@@ -1,0 +1,1 @@
+<?php\nnamespace App\Models;\nclass Tag{ protected \$fillable = ['name']; }

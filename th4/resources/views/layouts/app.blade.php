@@ -1,0 +1,1 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Th4 App</title></head><body>@yield('content')</body></html>

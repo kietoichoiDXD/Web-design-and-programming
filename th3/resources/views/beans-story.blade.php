@@ -1,0 +1,1 @@
+@extends('layouts.app')\n@section('content')\n<h1>Beans Story</h1>\n@endsection

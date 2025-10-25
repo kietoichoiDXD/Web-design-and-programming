@@ -1,0 +1,1 @@
+<?php\nnamespace App\Http\Requests;\nclass PostRequest { /* validation rules here */ }

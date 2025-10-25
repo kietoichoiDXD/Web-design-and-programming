@@ -1,0 +1,1 @@
+<?php\nnamespace App\Http\Controllers;\nclass QuestionController{ public function index(){ return 'Questions'; } }

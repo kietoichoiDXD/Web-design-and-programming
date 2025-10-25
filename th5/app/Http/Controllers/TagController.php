@@ -1,0 +1,1 @@
+<?php\nnamespace App\Http\Controllers;\nclass TagController{ public function index(){ return 'Tags'; } }

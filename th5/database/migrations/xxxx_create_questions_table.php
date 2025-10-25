@@ -1,0 +1,1 @@
+<?php\n// create questions table placeholder\n

@@ -1,0 +1,1 @@
+<?php\nnamespace App\Models;\nclass Post { protected \$fillable = ['title','body']; }

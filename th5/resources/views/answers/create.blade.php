@@ -1,0 +1,1 @@
+@extends('layouts.app')\n@section('content')<h1>Create Answer</h1>@endsection

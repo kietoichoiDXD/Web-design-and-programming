@@ -1,0 +1,1 @@
+<?php\nnamespace App\Models;\nclass User{ protected \$fillable = ['name','email']; }

@@ -1,0 +1,1 @@
+<?php\nnamespace App\Providers;\nclass AuthServiceProvider{ /* register policies */ }

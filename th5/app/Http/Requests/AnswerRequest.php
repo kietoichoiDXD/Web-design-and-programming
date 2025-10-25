@@ -1,0 +1,1 @@
+<?php\nnamespace App\Http\Requests;\nclass AnswerRequest{ /* rules */ }

@@ -1,0 +1,1 @@
+<?php\n// create tags table placeholder\n

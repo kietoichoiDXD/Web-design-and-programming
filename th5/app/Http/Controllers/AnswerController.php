@@ -1,0 +1,1 @@
+<?php\nnamespace App\Http\Controllers;\nclass AnswerController{ public function store(){ return 'Store answer'; } }

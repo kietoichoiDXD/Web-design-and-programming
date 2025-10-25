@@ -1,0 +1,1 @@
+<?php\nnamespace App\Models;\nclass Answer{ protected \$fillable = ['question_id','body']; }
